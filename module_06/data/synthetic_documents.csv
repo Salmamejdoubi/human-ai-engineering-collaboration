@@ -1,0 +1,25 @@
+doc_id,domain,source,status,title,text
+NQG,Network quality,Technical guide,current,Network quality: packet loss latency TWAMP,Compare measurement windows and verify probe reachability before classifying degradation.
+NQI,Network quality,Incident record,current,Network quality: packet loss latency TWAMP,A routing change coincided with increased latency; comparison against a stable reference path isolated the affected segment.
+NQP,Network quality,Operational procedure,current,Network quality: packet loss latency TWAMP,"Record time window, impacted path and validation evidence; request peer review before escalation."
+NQX,Network quality,Technical guide,superseded,Network quality: packet loss latency TWAMP legacy checklist,Legacy packet loss latency TWAMP workflow. Superseded example; do not use for operational decisions.
+DQG,Data quality,Technical guide,current,Data quality: inventory reconciliation discrepancy,Compare equipment identifiers and check the inventory revision against the source record.
+DQI,Data quality,Incident record,current,Data quality: inventory reconciliation discrepancy,Duplicate inventory records were traced to an incomplete identifier mapping after a migration.
+DQP,Data quality,Operational procedure,current,Data quality: inventory reconciliation discrepancy,"Log the discrepancy, preserve the original record and obtain data owner approval before correction."
+DQX,Data quality,Technical guide,superseded,Data quality: inventory reconciliation discrepancy legacy checklist,Legacy inventory reconciliation discrepancy workflow. Superseded example; do not use for operational decisions.
+FOG,Fibre engineering,Technical guide,current,Fibre engineering: optical attenuation loss budget,Compare measured optical loss with the approved design budget and inspect connector documentation.
+FOI,Fibre engineering,Incident record,current,Fibre engineering: optical attenuation loss budget,An unexplained loss increase was associated with a connector replacement; a repeat measurement confirmed recovery.
+FOP,Fibre engineering,Operational procedure,current,Fibre engineering: optical attenuation loss budget,Record measurement method and design reference; obtain engineering approval before accepting the link.
+FOX,Fibre engineering,Technical guide,superseded,Fibre engineering: optical attenuation loss budget legacy checklist,Legacy optical attenuation loss budget workflow. Superseded example; do not use for operational decisions.
+MWG,Microwave engineering,Technical guide,current,Microwave engineering: microwave fade margin modulation,Compare received signal and modulation history with the approved link budget.
+MWI,Microwave engineering,Incident record,current,Microwave engineering: microwave fade margin modulation,A temporary modulation reduction coincided with fading; subsequent signal recovery restored throughput.
+MWP,Microwave engineering,Operational procedure,current,Microwave engineering: microwave fade margin modulation,Document link history and authorised configuration; escalate persistent deviations for specialist review.
+MWX,Microwave engineering,Technical guide,superseded,Microwave engineering: microwave fade margin modulation legacy checklist,Legacy microwave fade margin modulation workflow. Superseded example; do not use for operational decisions.
+5GG,5G readiness,Technical guide,current,5G readiness: TDD synchronisation timing,Verify timing reference availability and compare the observed synchronisation state with the design.
+5GI,5G readiness,Incident record,current,5G readiness: TDD synchronisation timing,A timing alarm followed a reference source interruption; recovery was confirmed after reference restoration.
+5GP,5G readiness,Operational procedure,current,5G readiness: TDD synchronisation timing,Capture timing evidence and obtain change approval before any configuration action.
+5GX,5G readiness,Technical guide,superseded,5G readiness: TDD synchronisation timing legacy checklist,Legacy TDD synchronisation timing workflow. Superseded example; do not use for operational decisions.
+MOG,Methods and operations,Technical guide,current,Methods and operations: handover acceptance checklist,"Confirm required evidence, ownership and acceptance criteria before closing the handover."
+MOI,Methods and operations,Incident record,current,Methods and operations: handover acceptance checklist,A handover was delayed because the acceptance record lacked a named owner and evidence attachment.
+MOP,Methods and operations,Operational procedure,current,Methods and operations: handover acceptance checklist,"Assign an owner, record outstanding checks and require approval before closure."
+MOX,Methods and operations,Technical guide,superseded,Methods and operations: handover acceptance checklist legacy checklist,Legacy handover acceptance checklist workflow. Superseded example; do not use for operational decisions.

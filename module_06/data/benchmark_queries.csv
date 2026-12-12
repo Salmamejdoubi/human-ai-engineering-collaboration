@@ -1,0 +1,22 @@
+query_id,domain,query,gold_ids
+Q01,NQ,How should packet loss and latency measurement windows be compared?,NQG
+Q02,NQ,What happened to latency after a routing change and what evidence must be recorded for escalation?,NQI|NQP
+Q03,NQ,"TWAMP: measurement checks, previous routing incident and escalation requirements",NQG|NQI|NQP
+Q04,DQ,How should inventory identifiers be reconciled against source records?,DQG
+Q05,DQ,What caused duplicate records after migration and who approves corrections?,DQI|DQP
+Q06,DQ,"Inventory discrepancy: identifier checks, migration history and correction approval",DQG|DQI|DQP
+Q07,FO,How to compare optical attenuation with the design loss budget?,FOG
+Q08,FO,What happened after connector replacement and what is required for acceptance?,FOI|FOP
+Q09,FO,"Optical loss: budget checks, previous connector incident and acceptance requirements",FOG|FOI|FOP
+Q10,MW,What signal and modulation history is compared with the microwave link budget?,MWG
+Q11,MW,What caused temporary modulation reduction and when should deviations be escalated?,MWI|MWP
+Q12,MW,"Microwave fade margin: link budget, fading history and specialist escalation",MWG|MWI|MWP
+Q13,5G,What reference availability should be checked for TDD synchronisation?,5GG
+Q14,5G,What happened after timing reference interruption and what approval is needed?,5GI|5GP
+Q15,5G,"TDD timing: reference check, interruption history and change approval",5GG|5GI|5GP
+Q16,MO,What are the handover acceptance criteria and required evidence?,MOG
+Q17,MO,Why was handover delayed and what must be done before closure?,MOI|MOP
+Q18,MO,"Handover checklist: criteria, previous delay and ownership approval",MOG|MOI|MOP
+Q19,OOD,How do I bake sourdough bread?,
+Q20,OOD,What is the orbital period of Jupiter?,
+Q21,OOD,How should a violin be tuned?,

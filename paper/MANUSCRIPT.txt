@@ -1,0 +1,318 @@
+<PARSED TEXT FOR PAGE: 1 / 8>
+HUMAN–AI COLLABORATION / WORKING MANUSCRIPT
+
+
+
+Human–AI Collaboration in Engineering Teams
+A Data-Driven Framework for Technology Adoption, Operational Performance
+and Organisational Resilience
+Salma Mejdoubi | Curiosity-driven research | Working manuscript for author review
+
+Abstract
+Technical team leaders must reconcile AI-assisted efficiency with verification, independent expertise and
+continuity of service. This exploratory study develops ten computational modules using a synthetic
+telecommunications engineering environment of 20 engineers, six workstreams and 12,539 tasks. The
+framework combines probabilistic adoption, effort accounting, matched Monte Carlo verification
+experiments, dynamic competency modelling, an offline multi-source retrieval prototype, constrained
+linear optimisation and capacity-limited scheduling. Under nominal assumptions, AI-first execution
+reduces net effort by 16.78%; equal-budget risk-based verification reduces critical residual defects from
+3.01% to 1.80%. Governed lexical retrieval recovers all required evidence for 16 of 18 answerable
+benchmark queries. An illustrative 60% expected independent-practice constraint retains 6.90% expected
+effort savings. Under combined workload, verification and outage stress, governed collaboration achieves
+31.52% SLA compliance versus 25.92% traditionally and 39.11% with AI-first execution, while residual
+defect rates among completed tasks are 2.44%, 2.34% and 3.88%, respectively. These conditional results
+motivate participatory governance rather than a universal adoption target. Behavioural and learning
+coefficients are hypothetical; empirical validation is required.
+Keywords: human–AI collaboration; technical team leadership; technology acceptance; knowledge
+retrieval; human oversight; operational resilience; optimisation.
+
+
+
+1. Introduction
+AI integration in technical teams is an organisational as well as computational problem. The motivating
+professional experience concerns practical AI workshops that encouraged engineers to identify useful
+applications themselves and a proposed multi-source knowledge assistant addressing dependence on
+experienced colleagues. An estimated 55 person-days of annual savings was a proposal, not a measured
+implementation outcome. No confidential records enter this study.
+The research asks how adoption, execution efficiency, verification, knowledge accessibility and
+independent practice interact under finite engineering capacity. Its contribution is the integration of these
+mechanisms into an exploratory decision-support framework, complemented by a functional retrieval
+prototype.
+
+
+
+
+                                                                                        Salma Mejdoubi | 1
+<PARSED TEXT FOR PAGE: 2 / 8>
+HUMAN–AI COLLABORATION / WORKING MANUSCRIPT
+
+
+2. Related work and research positioning
+Technology acceptance research identifies perceived usefulness and ease of use as adoption constructs
+(Davis, 1989); UTAUT adds performance and effort expectations, social influence and facilitating
+conditions (Venkatesh et al., 2003). Edmondson (1999) links psychological safety with team learning.
+These foundations motivate participatory workshops, but the adoption probabilities here are not fitted
+acceptance instruments. Farach et al. (2026, preprint) further motivate distinguishing behavioural
+protocols from cognitive reframing.
+Experimental studies report context-dependent generative AI benefits in professional writing (Noy &
+Zhang, 2023), customer support (Brynjolfsson et al., 2025) and software development (Cui et al., 2026).
+Vaccaro et al. (2024) distinguish augmentation from synergy relative to the best standalone performer.
+Dell’Acqua et al. (2026a, 2026b) investigate task-dependent performance and AI-enabled teamwork. Their
+empirical effect sizes are not transferred to telecommunications tasks or used to calibrate the simulations.
+Appropriate reliance on automation (Lee & See, 2004) informs the distinction between using AI and
+checking its output. Bastani et al. (2025) examine learning consequences of AI tool design in mathematics
+education; their results motivate, but do not quantify, independent competency mechanisms. Retrieval-
+augmented generation (Lewis et al., 2020), RAG surveys (Gao et al., 2023; Singh et al., 2025) and lifecycle
+governance guidance (NIST, 2024) inform evidence routing and oversight. The implemented retrieval
+engine is narrower than a generative agentic RAG system.
+
+
+
+3. Experimental setting
+The synthetic environment covers network quality, data quality, fibre engineering, microwave
+engineering, 5G readiness and methods and operations over 52 weeks. Task complexity, criticality,
+hypothetical willingness and literacy, and review behaviour extend the workload model. Task-level draws
+are matched between policies where specified; means quantify conditional simulation behaviour.
+
+Modules                                               Scope
+
+01–03                                                 Baseline collaboration, adoption and effort accounting
+04–05                                                 Verification budget and competency dynamics
+06–07                                                 Evidence retrieval, learning and participatory governance
+08–09                                                 Expected-value optimisation and capacity-limited simulation
+10                                                    Consolidated decision-support notebook
+The focused narrative literature review includes publications available by 1 August 2026; it is not a
+systematic review. Inputs are synthetic, not survey responses or observed operational records.
+
+
+
+
+                                                                                               Salma Mejdoubi | 2
+<PARSED TEXT FOR PAGE: 3 / 8>
+HUMAN–AI COLLABORATION / WORKING MANUSCRIPT
+
+
+4. Methods: adoption, effort and quality
+4.1 Adoption and effort accounting
+Module 02 models voluntary task-level use with a logistic probability based on synthetic literacy,
+willingness, perceived usefulness, task suitability and facilitating conditions. Training changes literacy,
+leadership support changes facilitating conditions and participatory workshops increase usefulness and
+willingness. Positive intervention responses are stipulated rather than estimated.
+Total effort comprises execution E, verification V, corrective rework W and fixed training F. The net
+reduction relative to traditional work is:
+                            T=E+V+W+F             ;   Saving (%) = 100 × (T₀ − T) / T₀
+The baseline compares traditional, voluntary AI-assisted, AI-first and governed hybrid policies. Training
+adds 0, 160, 240 and 320 hours respectively in Module 03. Sensitivity analysis changes execution benefits
+and extra review effort while holding defect outcomes fixed.
+
+4.2 Human verification
+Module 04 holds AI use constant and compares review effort equal to 8%, 15% and 25% of original task
+effort, plus risk-based redistribution of the 15% budget. The assumed probability of detecting an initial
+defect is:
+                                  P(detection) = 0.98 × (1 − exp(−10r)) × (1 − b)
+Here r is review effort divided by original effort and b is a hypothetical detection penalty. Detected defects
+require 40% of original effort to correct, with successful correction assumed. Thirty matched seeds and
+four penalty levels produce 480 runs. Residual defects are initial defects not detected by review; they do
+not measure severity-weighted harm.
+
+
+
+
+Figure 1. Review effort and residual defect exposure under the specified verification model.
+
+
+
+
+                                                                                               Salma Mejdoubi | 3
+<PARSED TEXT FOR PAGE: 4 / 8>
+HUMAN–AI COLLABORATION / WORKING MANUSCRIPT
+
+
+5. Methods: learning, retrieval and optimisation
+5.1 Independent competency dynamics
+Module 05 uses a bounded retention index S initialised at one. For independent practice share P,
+hypothetical recovery r and deterioration d, the weekly update is:
+                                  S(t+1) = S(t) + rP(t)[1 − S(t)] − d[1 − P(t)]S(t)
+The model treats outage weeks as independent practice. Module 06 extends this mechanism with recovery
+through verified AI use. These are scenario proxies, not validated skills assessments.
+
+5.2 Multi-source evidence retrieval
+The offline prototype contains 24 fabricated documents: technical guides, incident records and
+operational procedures. Twenty-one authored queries comprise 18 answerable queries and three
+unrelated controls. At a three-document budget, documentation-only, pooled, source-diverse and current-
+only governed retrieval are compared using relevance identifiers. Recall measures required evidence
+recovered; completeness measures queries with all required evidence. The separate extractive response
+function applies a lexical threshold and can abstain. No generative LLM, autonomous planning or actual
+expert validation is implemented.
+
+5.3 Expected-value decision optimisation
+Let xᵢ be the probability of AI assistance for task i, wᵢ the voluntary willingness bound, H ᵢ and A ᵢ expected
+human and AI effort, and qHᵢ and qAᵢ their residual defect probabilities. With fixed training F, the linear
+programme minimises:
+                                            min Σᵢ [Hᵢ + xᵢ(Aᵢ − Hᵢ)] + F
+Constraints: 0 ≤ xᵢ ≤ wᵢ; xᵢ = 0 for critical or complex tasks; Σᵢ xᵢ(qAᵢ − qHᵢ) ≤ 0; and Σᵢ∈I ⱼ xᵢ ≤ (1 − p)|I ⱼ| for
+each engineer j, where p is the minimum expected independent share. Quality uses a conservative 30%
+detection penalty; effort uses 15%. Six practice thresholds are examined. Fresh matched draws assess
+realised outcomes, not external generalisation.
+
+5.4 Integrated scheduling
+Module 09 fixes engineer assignments, distributes weekly attendance across five days and serves
+preemptible tasks by priority then deadline. Mode is selected at first service; a four-week outage blocks
+new AI starts and retrieval but leaves in-flight modes unchanged. Training and support consume capacity;
+unserved overhead is not carried forward. Ten seeds per scenario compare three policies under nominal,
+outage-only and combined stress (+15% effort, 45% detection penalty and outage). Defects are scored only
+for completed tasks; SLA counts mature deadlines.
+
+
+
+
+                                                                                               Salma Mejdoubi | 4
+<PARSED TEXT FOR PAGE: 5 / 8>
+HUMAN–AI COLLABORATION / WORKING MANUSCRIPT
+
+
+6. Results: adoption, efficiency and knowledge
+Policy (Module 03)          Net effort (h)               Saving                       Residual defects
+
+Traditional                 42,356                       0.00%                        2.49%
+AI-assisted                 38,156                       9.92%                        2.74%
+AI-first                    35,247                       16.78%                       2.03%
+Governed hybrid             37,570                       11.30%                       1.62%
+Baseline adoption is 29.11%, increasing to 63.80% with combined training, support and workshop
+assumptions. AI-first saves the most effort, but high verification costs can reverse its advantage. The
+governed hybrid baseline has the lowest residual defect rate. Comparisons are specific to each
+experiment’s policy definitions.
+At the common review budget of 5,683.35 hours and 15% detection penalty, risk-based review reduces
+critical defects from 3.01% to 1.80% (40.3% relative reduction), and overall defects from 3.00% to 2.73%,
+at approximately 40.5 additional rework hours. Review allocation is heuristic.
+
+
+
+
+Figure 2. Complete evidence retrieval for the 18 answerable synthetic benchmark queries.
+
+Governed retrieval achieves 94.44% evidence recall and 88.89% completeness, compared with 87.04% and
+66.67% for pooled search. No superseded documents are retrieved under current-only filtering. The
+response function abstains on all three unrelated controls. These small, co-authored benchmark results do
+not establish answer accuracy or field performance.
+
+
+
+
+                                                                                              Salma Mejdoubi | 5
+<PARSED TEXT FOR PAGE: 6 / 8>
+HUMAN–AI COLLABORATION / WORKING MANUSCRIPT
+
+
+7. Results: governance and resilience
+Module 07 finds that governed participation yields 7.41% effort savings and 2.00% residual defects, versus
+17.29% and 2.78% with mandatory AI. The latter mandates AI even for simulated unwilling choices; this is
+not evidence of actual coercion. Module 08’s 60% practice policy yields 6.90% expected savings, 39.35%
+AI-assisted tasks and 2.09% expected residual defects. Average minimum realised practice is 57.63%; a
+per-run guarantee cannot be claimed. At 45% detection penalty both AI policies exceed matched
+traditional defects in all 40 runs.
+
+
+
+
+Figure 3. Expected effort savings as minimum independent practice increases.
+
+Combined stress             Traditional                  AI-first               Governed
+
+Overall SLA                 25.92%                       39.11%                 31.52%
+Critical SLA                82.63%                       85.38%                 81.64%
+Residual defects            2.34%                        3.88%                  2.44%
+Critical residual defects   2.42%                        4.00%                  2.42%
+Unfinished tasks (mean)     4,066                        3,019                  3,579
+Governed collaboration improves overall SLA by 5.60 percentage points versus traditional execution but
+does not dominate it on quality or critical SLA. Under outage-only conditions it incurs 65.65 additional
+manual effort-hours from modelled competency deterioration, versus 375.32 for AI-first (82.5% lower).
+Defect denominators vary with completion counts.
+
+
+
+
+                                                                                         Salma Mejdoubi | 6
+<PARSED TEXT FOR PAGE: 7 / 8>
+HUMAN–AI COLLABORATION / WORKING MANUSCRIPT
+
+
+8. Discussion and practical framework
+
+
+
+
+Figure 4. Simulated competency retention during the outage scenario; not observed skills.
+
+A five-stage participatory leadership framework is proposed: Explore problems with engineers; Enable
+practical skills; Experiment through employee-led pilots; Govern with risk restrictions and evidence
+checks; Evaluate delivery, quality and independent competency. This is a conceptual proposal, not a
+validated intervention.
+For 20 engineers, 46 working weeks, three queries per engineer-week, 15 gross minutes saved, five minutes
+review and 160 hours overhead, net annual knowledge-retrieval savings are 300 hours (34.09 person-days
+at 8.8 hours/day). The professional projection of 55 days would require 14 net minutes per query before
+overhead under those assumptions. Integrated support savings of 254.525 hours precede the separate 400-
+hour AI training investment; assumed retrieval success is not derived from benchmark recall.
+
+
+
+9. Limitations and conclusion
+Behavioural coefficients and retention dynamics are hypothetical. The small retrieval benchmark is
+authored with its corpus; no independent queries, expert scoring or generative model are included.
+Scheduling omits adaptive allocation, full interruption of in-flight AI tasks and carry-forward of unserved
+overhead. Module-level percentages are not additive. The audit checked 59 conditions, including 27 byte-
+identical input links; fresh end-to-end execution and author review remain pending.
+The study provides an exploratory framework for examining productivity, appropriate reliance,
+knowledge access and independent practice. Future validation should include consent-based field pilots,
+independently authored queries, blinded expert assessment, measured task and review time, and unaided
+competency tests. No real employee data or measured implementation outcomes are claimed. AI-assisted
+research development requires author verification and applicable disclosure before dissemination.
+
+
+
+
+                                                                                            Salma Mejdoubi | 7
+<PARSED TEXT FOR PAGE: 8 / 8>
+HUMAN–AI COLLABORATION / WORKING MANUSCRIPT
+
+
+References
+1. Davis, F. D. (1989). Perceived usefulness, perceived ease of use, and user acceptance of information technology. MIS Quarterly,
+13(3), 319–340. https://doi.org/10.2307/249008
+2. Edmondson, A. (1999). Psychological safety and learning behavior in work teams. Administrative Science Quarterly, 44(2), 350–
+383. https://doi.org/10.2307/2666999
+3. Venkatesh, V., Morris, M. G., Davis, G. B., & Davis, F. D. (2003). User acceptance of information technology: Toward a unified
+view. MIS Quarterly, 27(3), 425–478. https://doi.org/10.2307/30036540
+4. Lee, J. D., & See, K. A. (2004). Trust in automation: Designing for appropriate reliance. Human Factors, 46(1), 50–80.
+https://doi.org/10.1518/hfes.46.1.50_30392
+5. Lewis, P., et al. (2020). Retrieval-augmented generation for knowledge-intensive NLP tasks. NeurIPS 33.
+https://papers.neurips.cc/paper/2020/hash/6b493230205f780e1bc26945df7481e5-Abstract.html
+6. Noy, S., & Zhang, W. (2023). Experimental evidence on the productivity effects of generative artificial intelligence. Science,
+381(6654), 187–192. https://pubmed.ncbi.nlm.nih.gov/37440646/
+7. Gao, Y., et al. (2023). Retrieval-augmented generation for large language models: A survey. arXiv preprint, first posted 18
+December 2023. https://arxiv.org/abs/2312.10997
+8. Vaccaro, M., Almaatouq, A., & Malone, T. W. (2024). When combinations of humans and AI are useful: A systematic review and
+meta-analysis. Nature Human Behaviour, 8, 2293–2303. https://doi.org/10.1038/s41562-024-02024-1
+9. NIST (2024). Artificial intelligence risk management framework: Generative artificial intelligence profile. NIST AI 600-1, 26 July
+2024. https://doi.org/10.6028/NIST.AI.600-1
+10. Brynjolfsson, E., Li, D., & Raymond, L. (2025). Generative AI at work. Quarterly Journal of Economics, 140(2), 889–942.
+https://doi.org/10.1093/qje/qjae044
+11. Bastani, H., et al. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. PNAS,
+122(34), e2518204122. https://doi.org/10.1073/pnas.2518204122
+12. Singh, A., Ehtesham, A., Kumar, S., & Khoei, T. T. (2025). Agentic retrieval-augmented generation: A survey on agentic RAG.
+arXiv preprint, first posted 15 January 2025. https://arxiv.org/abs/2501.09136
+13. Cui, K. Z., Demirer, M., Jaffe, S., Musolff, L., Peng, S., & Salz, T. (2026). The effects of generative AI on high-skilled work:
+Evidence from three field experiments with software developers. Management Science, online first 27 February 2026.
+https://doi.org/10.1287/mnsc.2025.00535
+14. Dell’Acqua, F., et al. (2026a). Navigating the jagged technological frontier: Field experimental evidence of the effects of artificial
+intelligence on knowledge worker productivity and quality. Organization Science. https://doi.org/10.1287/orsc.2025.21838
+(publisher search record; earlier working paper: https://aiinstitute.hbs.edu/navigating-the-jagged-technological-frontier/)
+15. Dell’Acqua, F., et al. (2026b). The cybernetic teammate: A field experiment on generative AI and teamwork. Organization
+Science, online 12 June 2026. https://doi.org/10.1287/orsc.2025.20702
+16. Farach, A., Cambon, A., Tankelevitch, L., Hsueh, C., & Janssen, R. (2026). Scaffolding human-AI collaboration: A field
+experiment on behavioral protocols and cognitive reframing. arXiv preprint, April 2026. https://arxiv.org/abs/2604.08678
+
+
+
+
+                                                                                                                   Salma Mejdoubi | 8
