@@ -25,7 +25,7 @@ weeks = sorted(demand.week.unique())
 week_map = {w:i+1 for i,w in enumerate(weeks)}
 streams = sorted(demand.stream.unique())
 assert len(weeks)==52 and len(streams)==6 and len(team)==20
-nominal = team.groupby('home_stream').size()*35.2
+nominal = team.groupby('home_stream').size()*34.0
 capacity = attendance.groupby(['week','stream']).available_hours.sum()
 records = []; task_id = 0
 for stream in streams:
