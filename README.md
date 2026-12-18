@@ -1,3 +1,13 @@
+# Research revision v2 — development status
+
+This branch contains an unfinished computational revision. Archived outputs, manuscript and audit documents below refer to v1 unless explicitly marked v2. Do not interpret them as regenerated results. The original main branch preserves the archived experiment.
+
+The revised synthetic organisation uses six anonymised workstreams with headcounts 4, 3, 2, 2, 2, 7. Assumed weekly capacity is 40 hours at 85% effective availability before absences. Arrival rates and task durations are hypothetical. No employee records are included.
+
+Run `python reproduce.py` in a clean checkout to regenerate inputs and execute notebooks sequentially. The revision has not yet been validated.
+
+---
+
 # Human–AI Collaboration in Engineering Teams
 
 *A data-driven framework for technology adoption, operational performance and organisational resilience.*
