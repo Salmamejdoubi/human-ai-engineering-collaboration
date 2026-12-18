@@ -4,10 +4,13 @@ import matplotlib.pyplot as plt
 from pathlib import Path
 rng = np.random.default_rng(42)
 OUT = Path('data'); OUT.mkdir(exist_ok=True)
-streams = ['Network quality','Data quality','Fibre engineering','Microwave engineering','5G readiness','Methods and operations']
-headcount = [4,3,4,3,4,2]
-mean_arrivals = [42,60,34,32,45,24]
-effort = [3,2,4,4,3,3]
+# Public synthetic workstream labels; no employee identities or measured workload.
+streams = ['TCAP programmes','Methods and operations','Data quality','Service quality','Fibre design','Transmission preparation']
+headcount = [4,3,2,2,2,7]
+# Illustrative workload mix: 12 tasks per engineer per week, before seasonality.
+mean_arrivals = [12*n for n in headcount]
+effort = [3,3,2,3,4,3]
+assert sum(headcount)==20 and len(streams)==6
 weeks = pd.date_range('2024-01-01', periods=52, freq='W-MON') # synthetic calendar, not experiment date
 
 from matplotlib import colormaps
@@ -33,7 +36,7 @@ attendance=[]; demand=[]
 for i,week in enumerate(weeks):
     for row in team.itertuples():
         absent=int(rng.choice([0,1,2,5],p=[.84,.09,.04,.03]))
-        attendance.append((week,row.engineer,row.home_stream,absent,44*.8*(5-absent)/5))
+        attendance.append((week,row.engineer,row.home_stream,absent,40*.85*(5-absent)/5))
     for j,stream in enumerate(streams):
         seasonal=1+.15*np.sin(2*np.pi*i/26+j)
         surge=1.4 if 22<=i<=25 and j in [0,3,4] else 1
@@ -43,7 +46,7 @@ attendance=pd.DataFrame(attendance,columns=['week','engineer','stream','absent_d
 demand=pd.DataFrame(demand,columns=['week','stream','incoming_tasks','hours_per_task','incoming_hours'])
 attendance.to_csv(OUT/'attendance.csv',index=False); demand.to_csv(OUT/'demand.csv',index=False)
 assert len(attendance)==1040 and len(demand)==312
-assert attendance.available_hours.between(0,35.2+1e-9).all()
+assert attendance.available_hours.between(0,34.0+1e-9).all()
 
 
 capacity=attendance.groupby(['week','stream'],as_index=False).available_hours.sum()
