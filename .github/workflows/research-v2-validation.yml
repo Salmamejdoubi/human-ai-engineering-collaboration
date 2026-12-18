@@ -15,7 +15,18 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m pip install -r requirements.txt
-      - run: python reproduce.py
+      - name: First clean execution
+        run: |
+          python reproduce.py
+          find module_*/results reproduction -name '*.csv' -type f -print0 | sort -z | xargs -0 sha256sum > /tmp/first.sha256
+      - name: Independent clean checkout and repeat execution
+        run: |
+          git worktree add --detach /tmp/research-repeat HEAD
+          cd /tmp/research-repeat
+          python reproduce.py
+          sha256sum -c /tmp/first.sha256 | tee /tmp/repeat-check.txt
+          cp /tmp/repeat-check.txt "$GITHUB_WORKSPACE/reproduction/repeat-check.txt"
+          cp /tmp/first.sha256 "$GITHUB_WORKSPACE/reproduction/first-run.sha256"
       - uses: actions/upload-artifact@v4
         with:
           name: research-v2-results
